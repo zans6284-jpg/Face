@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Face Analyzer Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api/dist/face-api.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Face Analysis <span class="badge">Live</span></h1>
+            <p>Arahkan wajah ke kamera untuk analisis struktur</p>
+        </header>
+
+        <div class="main-layout">
+            <div class="viewfinder">
+                <video id="video" autoplay muted playsinline></video>
+                <canvas id="overlay"></canvas>
+                <div id="scan-line"></div>
+                <div id="loader" class="overlay-msg">Menginisialisasi AI...</div>
+            </div>
+
+            <div class="side-panel">
+                <div class="card result-card">
+                    <h3>Hasil Analisis</h3>
+                    <div id="results-content">
+                        <div class="placeholder-text">Menunggu pemindaian...</div>
+                    </div>
+                    <button id="btn-restart" class="btn-primary" style="display: none;">Scan Ulang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
